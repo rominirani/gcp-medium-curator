@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Google Cloud Medium Explorer</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>Google Cloud Medium Explorer</h1>
+        <p class="subtitle">Browse, filter, and search community engineering tutorials from medium.com/google-cloud.</p>
+      </div>
+      <nav class="nav-links" aria-label="Publication Links">
+        <span id="archive-badge" class="pill pill-blue">Loading archive...</span>
+        <a class="nav-btn" href="https://medium.com/google-cloud" target="_blank" rel="noopener noreferrer">Medium Pub</a>
+        <a class="nav-btn" href="https://gcptechnuggets.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
+        <a class="nav-btn" href="https://rominirani.github.io/gcp-medium-curator/" target="_blank" rel="noopener noreferrer">Weekly RSS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="ai-hero" aria-labelledby="ai-finder-heading">
+      <div class="ai-header">
+        <h2 id="ai-finder-heading">What are you building today?</h2>
+        <span id="ai-mode-badge" class="pill pill-amber">Smart Finder</span>
+      </div>
+      <p class="ai-sub">Describe a problem or stack and get the top 3 matching community articles with direct links.</p>
+
+      <form id="ask-form" class="ask-form">
+        <label class="sr-only" for="ask-input">Ask what you are building</label>
+        <input
+          id="ask-input"
+          type="text"
+          maxlength="250"
+          placeholder="Example: How do I govern MCP tools with BigQuery or stop runaway GCP spend?"
+          autocomplete="off"
+          required
+        />
+        <button id="ask-submit" type="submit" class="btn-primary">Find Articles</button>
+      </form>
+
+      <div class="example-chips" aria-label="Example queries">
+        <button type="button" class="chip" data-query="Stop runaway GCP billing">Stop runaway GCP billing</button>
+        <button type="button" class="chip" data-query="Build an AI agent in Java">Build an AI agent in Java</button>
+        <button type="button" class="chip" data-query="MCP and BigQuery governance">MCP + BigQuery governance</button>
+        <button type="button" class="chip" data-query="Zero-copy BigQuery lakehouse">Zero-copy BigQuery lakehouse</button>
+      </div>
+
+      <div id="ask-status" class="status-line" aria-live="polite"></div>
+      <div id="ask-results" class="ask-results"></div>
+    </section>
+
+    <section class="filter-panel" aria-label="Article Filters">
+      <div id="track-pills" class="track-pills"></div>
+
+      <div class="filter-controls">
+        <div class="control-group">
+          <label for="search-input">Keyword filter</label>
+          <input id="search-input" type="search" placeholder="Filter by title, author, tag, or tool..." autocomplete="off" />
+        </div>
+
+        <div class="control-group">
+          <label for="read-time-select">Read time</label>
+          <select id="read-time-select">
+            <option value="">Any length</option>
+            <option value="short">Quick read (&lt;= 5 min)</option>
+            <option value="medium">Standard (6 to 10 min)</option>
+            <option value="deep">Deep dive (11+ min)</option>
+          </select>
+        </div>
+
+        <label class="checkbox-label">
+          <input id="has-code-check" type="checkbox" />
+          <span>Has code</span>
+        </label>
+
+        <label class="checkbox-label">
+          <input id="has-github-check" type="checkbox" />
+          <span>Has GitHub repo</span>
+        </label>
+
+        <button id="clear-filters-btn" type="button" class="btn-secondary">Reset</button>
+      </div>
+    </section>
+
+    <section aria-label="Articles">
+      <div class="results-bar">
+        <span id="results-count" class="results-count">Loading articles...</span>
+        <span id="updated-at" class="updated-at"></span>
+      </div>
+      <div id="articles-grid" class="articles-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      Curated from <a href="https://medium.com/google-cloud" target="_blank" rel="noopener noreferrer">medium.com/google-cloud</a>. Full tutorials, code, and diagrams live on Medium.
+    </div>
+  </footer>
+</body>
+</html>

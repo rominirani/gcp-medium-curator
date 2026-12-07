@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'none'; script-src 'none'; base-uri 'none'; form-action 'none';" />
+  <title>Google Cloud Medium Weekly Playbook</title>
+  <link rel="stylesheet" href="playbook-print.css" />
+</head>
+<body>
+  <main class="sheet">
+    <header>
+      <h1>Google Cloud Medium Weekly Playbook</h1>
+      <span class="budget">Time Budget: ~2.5 to 3 hrs/week</span>
+    </header>
+
+    <p class="lead">
+      Turn 40 to 50 weekly submissions on <code>medium.com/google-cloud</code> into a high-signal weekly rhythm across Substack, LinkedIn, X, YouTube/Audio, and Slack/Discord RSS.
+    </p>
+
+    <div class="grid">
+      <div>
+        <section class="box">
+          <h2>1. Thursday (60 min) - Anchor Block</h2>
+          <ol>
+            <li><strong>Refresh &amp; shortlist (15 min):</strong> Open <code>gcp-medium-curator</code> in Antigravity and run <code>gcp-medium-weekly-curator</code> (or <code>git pull &amp;&amp; python3 scripts/collect_rss.py &amp;&amp; python3 scripts/export_triage_packet.py --days 7 &amp;&amp; python3 scripts/ai_triage.py --days 7 --mode prompt</code>).</li>
+            <li><strong>Pick winners (15 min):</strong> Review the Top 12 + Burst Warnings. Pick <strong>5 Picks + 1 Hidden Gem</strong> (real code, benchmarks, repos, track balance).</li>
+            <li><strong>Rebuild RSS &amp; pack (5 min):</strong> Update <code>curated/weeks.json</code>, run <code>build_weekly_rss.py</code> + <code>generate_weekly_pack.py</code>, then <code>git add curated/ docs/ &amp;&amp; git commit &amp;&amp; git push</code>.</li>
+            <li><strong>Schedule &amp; ping authors (25 min):</strong> From <code>work/pack-YYYY-Www/</code>, schedule Mon-Fri Daily Picks (<code>02</code>), Wednesday Carousel (<code>03</code>), Substack Notes (<code>04</code>), and send Author Share Kits (<code>06</code>).</li>
+          </ol>
+        </section>
+
+        <section class="box">
+          <h2>2. Friday Morning (30-45 min) - Publish &amp; Record</h2>
+          <ul>
+            <li><strong>Substack Digest:</strong> Paste <code>01-substack-friday-digest.md</code> into the <strong>Google Cloud Medium Weekly</strong> section on <code>gcptechnuggets.substack.com</code> and publish.</li>
+            <li><strong>5-Min Briefing (<code>05</code>):</strong> Record one 5-min screen walkthrough for YouTube (put all 5 Medium links at top of description) and publish audio to Substack Podcast / Spotify / Apple (or use NotebookLM + a 20-sec human intro).</li>
+          </ul>
+        </section>
+      </div>
+
+      <div>
+        <section class="box">
+          <h2>3. Mon - Fri Distribution</h2>
+          <h3>Mon - Fri Daily (5-10 min/day)</h3>
+          <ul>
+            <li>Confirm the scheduled <strong>1 Pick</strong> on LinkedIn (plain text) + X (&lt;= 280 chars) + Substack Note (<code>04</code>). Tag the author and reply to comments.</li>
+          </ul>
+          <h3>Tue &amp; Thu (10 min each)</h3>
+          <ul>
+            <li>Post one <strong>60-sec vertical Article Trailer</strong> (<code>05</code>) to YouTube Shorts, LinkedIn native video, and X.</li>
+          </ul>
+          <h3>Wednesday (15 min)</h3>
+          <ul>
+            <li>Post the <strong>6-slide Track Menu PDF Carousel</strong> (<code>03</code>) on LinkedIn so developers jump straight to their track.</li>
+          </ul>
+        </section>
+
+        <section class="box">
+          <h2>4. Always-On &amp; Friday Scorecard</h2>
+          <ul>
+            <li><strong>GitHub Actions (0 min):</strong> Polls Medium RSS every 4 hrs (<code>collect-rss.yml</code>) and rebuilds Slack/Discord XML on push (<code>publish-feed.yml</code>).</li>
+            <li><strong>Check 4 numbers every Friday (5 min):</strong>
+              (1) Substack open rate + top-clicked Medium link;
+              (2) LinkedIn clicks (Daily vs. Carousel);
+              (3) Medium Read Ratio on Featured Picks vs. average;
+              (4) Submission bursts in <code>work/triage-*.md</code> (stagger approvals).</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <section class="box">
+      <h2>Quick Reference</h2>
+      <div class="links-grid">
+        <div><strong>Medium Pub:</strong> https://medium.com/google-cloud</div>
+        <div><strong>Substack:</strong> https://gcptechnuggets.substack.com</div>
+        <div><strong>GitHub Repo:</strong> https://github.com/rominirani/gcp-medium-curator</div>
+        <div><strong>Slack/Discord RSS:</strong> https://rominirani.github.io/gcp-medium-curator/top5-weekly.xml</div>
+      </div>
+    </section>
+
+    <div class="print-note">Tip: Press Cmd+P (or Ctrl+P) and choose Portrait, Letter, 1 page to print or Save as PDF.</div>
+  </main>
+</body>
+</html>

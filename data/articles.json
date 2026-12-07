@@ -1,8 +1,30 @@
 {
   "source_feed": "https://medium.com/feed/google-cloud",
-  "updated_at": "2026-12-07T11:09:02Z",
-  "article_count": 10,
+  "updated_at": "2026-12-07T11:27:55Z",
+  "article_count": 11,
   "articles": [
+    {
+      "article_id": "4d95ed85b684",
+      "guid": "https://medium.com/p/4d95ed85b684",
+      "title": "Building an MCP App in Antigravity: Hugo Preview",
+      "url": "https://medium.com/google-cloud/building-an-mcp-app-in-antigravity-hugo-preview-4d95ed85b684",
+      "author": "Mete Atamel",
+      "tags": [
+        "generative-ai",
+        "google-cloud-platform"
+      ],
+      "pub_date": "2026-12-07T11:19:02Z",
+      "week_id": "2026-W50",
+      "track": "AI & Agents",
+      "word_count": 1242,
+      "read_time_min": 6,
+      "has_code": true,
+      "code_block_count": 2,
+      "has_github": true,
+      "image_count": 3,
+      "excerpt": "Building a Hugo Preview MCP App in AntigravityMCP Apps recently landed in Antigravity, and they open up a really neat way to extend your agentic workflow beyond plain text and JSON tool outputs. If you’re looking for a thorough introduction to the basics of MCP Apps and how to get started, Romin Irani wrote a great walkthrough in Getting Started with MCP Apps and MCP App Development in Google Antigravity. In short, an MCP App is an MCP server tool that ships its own interactive UI. Alongside its normal text or structured result, a tool declares a ui:// resource (text/html;profile=mcp-app) on the same MCP server. When that tool is invoked, Antigravity fetches that single self-contained HTML document, renders it inside a sandboxed iframe, and bridges it back to the server over JSON-RPC (postMessage). What makes this especially practical in Antigravity is where those UIs can live. Beyond rendering inline inside a conversation, an MCP App can register as a Side Panel (aux_pane) entrypoint (openable from the side panel's Plugins menu or driven directly by the agent) or as a full-page global sidebar view. And because the UI can call back into its own MCP server tools, it becomes a real...",
+      "first_seen_at": "2026-12-07T11:27:55Z"
+    },
     {
       "article_id": "004ba2cd44fb",
       "guid": "https://medium.com/p/004ba2cd44fb",

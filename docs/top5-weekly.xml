@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Google Cloud Medium - Top 5 Weekly Picks</title>
+    <link>https://medium.com/google-cloud</link>
+    <description>5 hand-picked Google Cloud community engineering articles every Friday.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 07 Dec 2026 11:19:09 +0000</lastBuildDate>
+    <atom:link href="https://rominirani.github.io/gcp-medium-curator/top5-weekly.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

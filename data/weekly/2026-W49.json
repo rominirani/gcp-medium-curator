@@ -1,0 +1,29 @@
+{
+  "week_id": "2026-W49",
+  "updated_at": "2026-12-07T11:09:02Z",
+  "article_count": 1,
+  "articles": [
+    {
+      "article_id": "fe5aeaf6bd4c",
+      "guid": "https://medium.com/p/fe5aeaf6bd4c",
+      "title": "Building my personal nutrition-tracking agent running on a Cloud Run instance",
+      "url": "https://medium.com/google-cloud/building-my-personal-nutrition-tracking-agent-running-on-a-cloud-run-instance-fe5aeaf6bd4c",
+      "author": "Sara Ford (Google)",
+      "tags": [
+        "google-cloud-run",
+        "serverless"
+      ],
+      "pub_date": "2026-12-05T06:09:54Z",
+      "week_id": "2026-W49",
+      "track": "AI & Agents",
+      "word_count": 587,
+      "read_time_min": 3,
+      "has_code": false,
+      "code_block_count": 0,
+      "has_github": false,
+      "image_count": 5,
+      "excerpt": "Cloud Run product imageI’m taking a nutrition course this winter (as one does for fun). Then I got the idea to build a personal agent based on the course materials to help me keep track of my nutrition, with a frontend UI designed just for me. Here are the details Google ADK & Gemini 4 Hydrogen — Gemini 4 Hydrogen answers my quick questions, like “what should I have for a snack” or “I couldn’t resist the popchips. Help me save this as a new food item,” and also helps me with meal planning for the day. TypeScript handles the math. Cloud Run instances — for hosting the web app. A Cloud Run instance provides me with a cost-effective, dedicated singleton container instance (think min & max instances = 1) that is long-lived (e.g. 7 days until restart) with a URL. My agent is ready-to-go whenever I need to log something or ask a question. SQLite on Cloud Storage — Stores all food logs, meal plans, chat history, and nutrition course embeddings (more on this below) in one SQLite file on a Cloud Storage FUSE volume. FYI, you have to use PRAGMA journal_mode = MEMORY to run SQLite over GCS FUSE without journal write errors. The Cloud Run instance singleton avoids lock contention. My coding...",
+      "first_seen_at": "2026-12-07T11:09:01Z"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+name: Publish Weekly Top 5 RSS Feed
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "curated/weeks.json"
+      - "scripts/build_weekly_rss.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build RSS XML and static page
+        run: python3 scripts/build_weekly_rss.py --feed-base-url https://rominirani.github.io/gcp-medium-curator
+
+      - name: Commit updated docs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain docs/)" ]; then
+            git add docs/
+            git commit -m "chore: rebuild weekly Top 5 RSS feed"
+            git push
+          else
+            echo "No feed changes to commit."
+          fi

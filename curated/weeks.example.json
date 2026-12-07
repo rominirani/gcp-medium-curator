@@ -1,0 +1,48 @@
+{
+  "feed_title": "Google Cloud Medium - Top 5 Weekly Picks",
+  "feed_description": "5 hand-picked Google Cloud community engineering articles every Friday.",
+  "site_url": "https://medium.com/google-cloud",
+  "weeks": [
+    {
+      "week_id": "2026-W50",
+      "title": "Top 5 Google Cloud Medium Picks (Week 50, 2026)",
+      "pub_date": "2026-12-11",
+      "digest_url": "https://medium.com/google-cloud",
+      "intro": "This week stood out for practical guardrails: stopping runaway cloud bills, building Java agents with ADK, and governing MCP data access.",
+      "picks": [
+        {
+          "title": "Google Cloud budgets don't stop spending. Defuse does.",
+          "author": "Leo Kling",
+          "url": "https://medium.com/google-cloud/google-cloud-budgets-dont-stop-spending-defuse-does-2c91927a676b",
+          "track": "Security & FinOps",
+          "read_time_min": 12,
+          "summary": "Budget alerts only email you after a runaway loop burns money. This open-source Terraform guard watches API traffic and cuts billing within minutes."
+        },
+        {
+          "title": "You Don't Need Python to Build AI Agents: Your First Agent in Java with ADK and Gemini",
+          "author": "Garima Agarwal",
+          "url": "https://medium.com/google-cloud/you-dont-need-python-to-build-ai-agents-your-first-agent-in-java-with-adk-and-gemini-e4799898c242",
+          "track": "AI & Agents",
+          "read_time_min": 6,
+          "summary": "Most agent tutorials start with pip install. This guide builds a tool-calling agent in Java with ADK and deploys it cleanly to Cloud Run."
+        },
+        {
+          "title": "Building a Borderless Lakehouse on Google Cloud: Zero-Copy Multi-Engine Analytics",
+          "author": "Abirami Sukumaran",
+          "url": "https://medium.com/google-cloud/building-a-borderless-lakehouse-on-google-cloud-zero-copy-multi-engine-analytics-004ba2cd44fb",
+          "track": "Data & Databases",
+          "read_time_min": 10,
+          "summary": "Shows how to share BigQuery and external engine tables without duplicating petabytes of storage, backed by runnable lab code."
+        }
+      ],
+      "hidden_gem": {
+        "title": "AG-UI + MCP in Practice: Moving Health Companion Off Local Files to Governed Data Tools",
+        "author": "John O'Donnell",
+        "url": "https://medium.com/google-cloud/ag-ui-mcp-in-practice-moving-health-companion-off-local-files-to-governed-data-tools-1f5251e1852b",
+        "track": "AI & Agents",
+        "read_time_min": 11,
+        "summary": "Replaces local JSON files with an MCP server backed by synthetic FHIR and BigQuery behind an AG-UI React frontend."
+      }
+    }
+  ]
+}

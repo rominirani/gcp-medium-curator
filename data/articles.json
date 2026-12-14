@@ -1,8 +1,58 @@
 {
   "source_feed": "https://medium.com/feed/google-cloud",
-  "updated_at": "2026-12-13T08:28:27Z",
-  "article_count": 51,
+  "updated_at": "2026-12-14T03:40:56Z",
+  "article_count": 53,
   "articles": [
+    {
+      "article_id": "eb8f57c7b4f5",
+      "guid": "https://medium.com/p/eb8f57c7b4f5",
+      "title": "Google Cloud Cost, Part 3: Pay Less for the Same BigQuery Storage",
+      "url": "https://medium.com/google-cloud/google-cloud-cost-part-3-pay-less-for-the-same-bigquery-storage-eb8f57c7b4f5",
+      "author": "Arun Shinde",
+      "tags": [
+        "bigquery",
+        "cost-optimization",
+        "finops",
+        "gcp-security-operations",
+        "google-cloud-platform"
+      ],
+      "pub_date": "2026-12-14T02:18:40Z",
+      "week_id": "2026-W51",
+      "track": "Security & FinOps",
+      "word_count": 3474,
+      "read_time_min": 16,
+      "has_code": true,
+      "code_block_count": 9,
+      "has_github": false,
+      "image_count": 8,
+      "excerpt": "A 37 GB table is 12.46 GB compressed: seven practices to choose the cheaper storage meter, keep fewer old versions, and expire what nobody reads Part 3 of 12 in a series on cutting Google Cloud cost and proving it Note: This series is based on an original tool I built for analysing Google Cloud billing, which I’ll share at the end of the series. A few sentences and grammar corrections were made with the help of AI tools, and the charts were drawn with code. 37 GB or 12 GB? The ten-row query in Part 2 read 37.17 GB from the public Stack Overflow questions table. The table’s Details tab in the BigQuery console gives a second size for the same data. Its Storage info showed the 37.17 GB as total logical bytes, next to 12.46 GB of physical bytes: Both numbers describe the same rows. Logical bytes are the uncompressed size. Physical bytes are what BigQuery actually keeps on disk, since it always stores data compressed. Storage is billed on one of the two, chosen per dataset, and logical is the default (storage billing models). In the US multi-region, a GiB of physical storage costs twice as much as a GiB of logical storage, but this table compresses about 3 to 1. On the physical meter...",
+      "first_seen_at": "2026-12-14T03:40:56Z"
+    },
+    {
+      "article_id": "854a0f88f016",
+      "guid": "https://medium.com/p/854a0f88f016",
+      "title": "Find spec gaps before your agents build: Lean for Antigravity swarms",
+      "url": "https://medium.com/google-cloud/find-spec-gaps-before-your-agents-build-lean-for-antigravity-swarms-854a0f88f016",
+      "author": "Kaz Sato",
+      "tags": [
+        "formal-verification",
+        "google-antigravity",
+        "lean",
+        "software-factories",
+        "swarm"
+      ],
+      "pub_date": "2026-12-14T00:45:58Z",
+      "week_id": "2026-W51",
+      "track": "AI & Agents",
+      "word_count": 4457,
+      "read_time_min": 20,
+      "has_code": false,
+      "code_block_count": 0,
+      "has_github": true,
+      "image_count": 26,
+      "excerpt": "Translate the spec into Lean, prove what a well-written spec should satisfy, and treat what can’t be proven as a gap to answer before your AI agents build. This post is for developers who have never used Lean or formal verification. The agy swarm playbook is a personal project and not an official Google product. The spec gaps that hurt an agent team most With Antigravity’s /swarm, dozens of AI agents work as a team and keep developing for hours. In an earlier post, I packaged how to run them into the agy swarm playbook, a set of instructions and scripts for swarm development. One problem I found after running this setup for long periods is gaps in the spec. When the spec leaves something out, each agent fills it in with its own guess. A human team would stop and ask “how should this work?”, but an agent decides on its own, implements it, and the change passes review. Another agent then decides differently. The hard part is that the author of a spec can’t see its gaps. A spec written in natural language looks complete to the person who wrote it. So I built a way to find spec gaps mechanically, using Lean. Lean and formal verification in one minute Formal verification means...",
+      "first_seen_at": "2026-12-14T03:40:56Z"
+    },
     {
       "article_id": "f3f1516db84c",
       "guid": "https://medium.com/p/f3f1516db84c",

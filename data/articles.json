@@ -1,6 +1,6 @@
 {
   "source_feed": "https://medium.com/feed/google-cloud",
-  "updated_at": "2026-12-15T19:21:56Z",
+  "updated_at": "2026-12-16T09:10:15Z",
   "article_count": 64,
   "articles": [
     {
@@ -69,13 +69,13 @@
       "pub_date": "2026-12-15T10:39:14Z",
       "week_id": "2026-W51",
       "track": "Data & Databases",
-      "word_count": 2061,
+      "word_count": 2075,
       "read_time_min": 9,
       "has_code": true,
       "code_block_count": 3,
       "has_github": false,
       "image_count": 11,
-      "excerpt": "Part 2: Learning Series on the Agentic Data Cloud on Google Cloud Platform Hello! Welcome to my learning journey on the Agentic Data Cloud on GCP. In my previous post, we built a working Apache Iceberg lakehouse on Google Cloud Storage and BigQuery for OmniRetail (a fictional omnichannel retailer running web, mobile, physical stores, and multi-cloud brand subsidiaries). In this post, we go one level deeper: what does Google Cloud's Borderless Lakehouse actually solve for practicing data engineers, how does a real AI agent prompt flow through it end-to-end, and where do the hidden FinOps bills hide? Let’s get started. Five Unsexy Problems Data Engineers Actually Face (Before Any AI Agent Ships) Data engineers rarely wake up asking for an “Agentic Lakehouse.” They wake up trying to solve five much more concrete headaches: The CFO / Multi-Cloud Egress Headache: “We already have 200 TB in AWS S3, Databricks, and Snowflake — plus SAP and Salesforce. Do I need a 12-month migration just to let our AI team use Gemini and BigQuery?” The Reverse-ETL Tax: “Our app team built a live store-inventory service on Postgres/AlloyDB and now wants 90-day order history joined in. Do I really have to...",
+      "excerpt": "Part 2: Learning Series on the Agentic Data Cloud on Google Cloud Platform Hello! Welcome to my learning journey on the Agentic Data Cloud on GCP. In my previous post, we built a working Apache Iceberg lakehouse on Google Cloud Storage and BigQuery for OmniRetail (a fictional omnichannel retailer running web, mobile, physical stores, and multi-cloud brand subsidiaries). In this post, we go one level deeper: what does Google Cloud's Borderless Lakehouse actually solve for practicing data engineers, how does a real AI agent prompt flow through it end-to-end, and where do the hidden FinOps bills hide? Let’s get started. Next in the series: 5 Architectural Trade-Offs wiring a Data Platform with Multi-Cloud Lakehouse Five Unsexy Problems Data Engineers Actually Face (Before Any AI Agent Ships) Data engineers rarely wake up asking for an “Agentic Lakehouse.” They wake up trying to solve five much more concrete headaches: The CFO / Multi-Cloud Egress Headache: “We already have 200 TB in AWS S3, Databricks, and Snowflake — plus SAP and Salesforce. Do I need a 12-month migration just to let our AI team use Gemini and BigQuery?” The Reverse-ETL Tax: “Our app team built a live...",
       "first_seen_at": "2026-12-15T19:21:56Z"
     },
     {

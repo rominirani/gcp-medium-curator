@@ -1,8 +1,32 @@
 {
   "source_feed": "https://medium.com/feed/google-cloud",
-  "updated_at": "2026-12-17T05:35:28Z",
-  "article_count": 83,
+  "updated_at": "2026-12-17T14:59:39Z",
+  "article_count": 84,
   "articles": [
+    {
+      "article_id": "adafcdc9ac00",
+      "guid": "https://medium.com/p/adafcdc9ac00",
+      "title": "Google Cloud Platform Technology Nuggets — December 1–15, 2026",
+      "url": "https://medium.com/google-cloud/google-cloud-platform-technology-nuggets-december-1-15-2026-adafcdc9ac00",
+      "author": "Romin Irani",
+      "tags": [
+        "gcp-tech-nuggets",
+        "gcp-weekly",
+        "google-cloud-platform",
+        "tech-nuggets"
+      ],
+      "pub_date": "2026-12-17T05:46:29Z",
+      "week_id": "2026-W51",
+      "track": "Cloud & DevOps",
+      "word_count": 1265,
+      "read_time_min": 6,
+      "has_code": false,
+      "code_block_count": 0,
+      "has_github": false,
+      "image_count": 14,
+      "excerpt": "Welcome to the December 1–15, 2026 edition of Google Cloud Platform Technology Nuggets. The nuggets are also available on YouTube. This will be the last edition of the year. The next edition will be after mid-January 2027. Thank you for your support this year and taking the time to read these nuggets. I wish you a Happy New Year 2027 in advance. AI and Machine Learning First up, Gemini 4 Hydrogen and Gemini 4 Neon are available in supported regions in Gemini for business and Google Antigravity. For more details, check out the blog post. Nano Banana 3 is now generally available in Gemini for business via the API and console studio, while rolling out to the Gemini agent. It adds sketch and pixel-locking mask edits, layer decomposition, native transparent cutouts, HEX color and font control, and layered SVGs with editable text. Priced at $0.034 per 1K image, it supports 4K and 8K upscaling, Interactions API multi-turn state, SynthID watermarks, and C2PA Content Credentials. Check out the blog post. To avoid visual drift across multi-turn Nano Banana 3 edits, a companion prompting guide shares repeatable formulas for the Gemini for business API and Gemini agent. Check out the guide....",
+      "first_seen_at": "2026-12-17T14:59:39Z"
+    },
     {
       "article_id": "14d40bc7cbaa",
       "guid": "https://medium.com/p/14d40bc7cbaa",

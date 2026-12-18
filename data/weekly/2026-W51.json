@@ -1,8 +1,56 @@
 {
   "week_id": "2026-W51",
-  "updated_at": "2026-12-17T20:27:54Z",
-  "article_count": 33,
+  "updated_at": "2026-12-18T04:58:39Z",
+  "article_count": 35,
   "articles": [
+    {
+      "article_id": "8df7924082d4",
+      "guid": "https://medium.com/p/8df7924082d4",
+      "title": "Google Cloud Medium in 2026: Real Stories, Celebrating our Writers, and Staying Human in the Age of…",
+      "url": "https://medium.com/google-cloud/google-cloud-medium-in-2026-real-stories-celebrating-our-writers-and-staying-human-in-the-age-of-8df7924082d4",
+      "author": "Romin Irani",
+      "tags": [
+        "google-cloud-platform",
+        "stats",
+        "year-in-review"
+      ],
+      "pub_date": "2026-12-18T02:49:27Z",
+      "week_id": "2026-W51",
+      "track": "Cloud & DevOps",
+      "word_count": 3532,
+      "read_time_min": 16,
+      "has_code": false,
+      "code_block_count": 0,
+      "has_github": true,
+      "image_count": 10,
+      "excerpt": "Google Cloud Medium in 2026: Real Stories, Celebrating our Writers, and Staying Human in the Age of AI A look back at the numbers, the people, the community stories, pushing back on AI Slop and getting ready for 2027. For the first time in the history of the Google Cloud Medium publication, we crossed 2,000 articles in a single calendar year, reaching 2,015 articles as of December 17, 2026 with two weeks still left on the clock. Thank you to every contributor who shared a tutorial, benchmark, architecture diagram, or honest production story this year, and to our 79,000 followers who keep reading and sharing these posts with their teams. While crossing a few numbers is a milestone to remember, the real story of 2026 was watching external community writers contribute more than 40% of the publication with honest benchmarks, debugging lessons, and unexpected real-world projects, right in the middle of a year when AI-generated fluff made reviewing harder than ever. Before we look at the charts and yearly trends, I want to share an honest note from the editor’s desk on reviewing in the age of AI slop, then celebrate the external writers and stories that showed what great technical...",
+      "first_seen_at": "2026-12-18T04:58:39Z"
+    },
+    {
+      "article_id": "cc620c1684d5",
+      "guid": "https://medium.com/p/cc620c1684d5",
+      "title": "How I 6x’d AI Agent Capacity on the Same 3 Nodes with Agent Substrate",
+      "url": "https://medium.com/google-cloud/how-i-6xd-ai-agent-capacity-on-the-same-3-nodes-with-agent-substrate-cc620c1684d5",
+      "author": "Karl Weinmeister",
+      "tags": [
+        "ai-agent",
+        "artificial-intelligence",
+        "cloud-computing",
+        "google-cloud",
+        "kubernetes"
+      ],
+      "pub_date": "2026-12-17T20:32:24Z",
+      "week_id": "2026-W51",
+      "track": "AI & Agents",
+      "word_count": 1818,
+      "read_time_min": 8,
+      "has_code": true,
+      "code_block_count": 2,
+      "has_github": true,
+      "image_count": 6,
+      "excerpt": "A developer’s guide to migrating stateful AI agents from Kubernetes Pods to sandboxed, hibernating Actors With a typical web API, one server instance can handle thousands of users at once. Stateful AI agents work the opposite way. Each session holds its own memory and files, so every active user usually gets their own container. That works fine for a prototype with five users. At fifty users, the math falls apart. Most of the time, an interactive AI agent isn’t doing anything. It’s waiting on an LLM response, a tool call, or a human typing the next prompt. That leaves you with an ugly trade-off: keep every session running and pay for idle CPU and RAM, or scale idle containers to zero, lose their in-memory state, and make users wait 15+ seconds for a cold start. Worse, running model-generated code inside standard containers with API keys in environment variables is a security headache waiting to happen. On Kubernetes, this usually shows up as a one-Pod-per-session ceiling. Agent Substrate, a CNCF Sandbox project, is an open-source runtime built to break it. Instead of keeping a dedicated Pod alive per agent, it hibernates idle agents to object storage with their memory and files...",
+      "first_seen_at": "2026-12-18T04:58:39Z"
+    },
     {
       "article_id": "adafcdc9ac00",
       "guid": "https://medium.com/p/adafcdc9ac00",
